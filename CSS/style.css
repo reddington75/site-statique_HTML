@@ -1,0 +1,588 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Montserrat", sans-serif;
+    box-sizing: border-box;
+    width: auto;
+    height: auto;
+}
+
+.navbar {
+    background-color: #152237;
+    display: flex;
+    flex-direction: row;
+    width: auto;
+    height: 80px;
+}
+
+.navbar img {
+    position: absolute;
+    width: 84px;
+    height: 31px;
+    top: 25px;
+    left: 98px;
+}
+
+.navbar p {
+    width: 110px;
+    height: 31px;
+    margin-top: 31px;
+    margin-left: 350px;
+    font-weight: 500;
+    font-size: 15px;
+    line-height: 1;
+    letter-spacing: 0, 015em;
+    text-align: center;
+    color: #FFFFFF;
+
+}
+
+.navbar input {
+    margin-left: 250px;
+    width: 420px;
+    height: 30px;
+    margin-top: 25px;
+    padding: 0 15px;
+    border: 1px solid #FFFFFF;
+    /* border-radius: 5px; */
+    text-align: left;
+    background-color: #152237;
+
+
+}
+
+.btn-connexion {
+
+    width: 130px;
+    height: 40px;
+    top: 20px;
+    margin-left: 450px;
+    margin-top: 20px;
+    border-radius: 6px;
+    background-color: #FFFFFF;
+    text-align: center;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    font-size: 15px;
+    line-height: 100%;
+    letter-spacing: -1.5%;
+    text-align: center;
+    vertical-align: middle;
+
+}
+
+.btn-inscription {
+    width: 130px;
+    height: 40px;
+    margin-top: 20px;
+    margin-left: 20px;
+    border-radius: 6px;
+    background: linear-gradient(to right, #44DD8A, #15B7E2);
+    text-align: center;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    font-size: 15px;
+    line-height: 100%;
+    letter-spacing: -1.5%;
+    text-align: center;
+    vertical-align: middle;
+
+}
+
+.hero {
+    background-image:
+        linear-gradient(to right, rgba(69, 221, 138, 0.85), rgba(32, 190, 210, 0.85)),
+        url("/Html-CSS/Image/bg-header.png");
+    background-size: cover;
+    background-position: center;
+    padding: 100px 20px;
+    text-align: center;
+    color: #1b2238;
+    height: 451px;
+}
+
+.hero h1 {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 800;
+    font-size: 48px;
+    line-height: 1;
+    letter-spacing: -0.015em;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.hero h2 {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: -1.5%;
+    text-align: center;
+    vertical-align: middle;
+    text-transform: uppercase;
+}
+
+.hero button {
+    width: 130px;
+    height: 40px;
+    border-radius: 6px;
+    background-color: #FFFFFF;
+
+}
+
+.info-formation {
+    display: flex;
+    flex-direction: row;
+    width: auto;
+    margin-left: 40px;
+}
+
+/* .contenu article {
+    display: flex;
+    flex-direction: column;
+} */
+
+.info-formation button {
+    /* display: flex;
+    flex-direction: column; */
+    display: block;
+    margin: 0 auto;
+    width: fit-content;
+    width: 225px;
+    height: 40px;
+    left: -48px;
+    opacity: 1;
+    border-radius: 6px;
+    background-color: #152237;
+    color: #FFFFFF;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    font-size: 15px;
+    line-height: 100%;
+    letter-spacing: -1.5%;
+    vertical-align: middle;
+    /* justify-content: center; 
+align-items: center; */
+    padding: 0px;
+}
+
+.contenu h2 {
+    width: 486;
+    height: 72;
+    top: 30px;
+    left: 97px;
+    opacity: 1;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 800;
+    font-style: "ExtraBold";
+    font-size: 36px;
+    line-height: 72px;
+    letter-spacing: -1.5%;
+}
+
+article {
+    width: 600px;
+    height: 390px;
+}
+
+article img {
+    width: 300px;
+    height: 200px;
+    top: 136px;
+    left: 100px;
+    opacity: 1;
+    margin: 2px;
+
+}
+
+.info-formation h3 {
+    width: 243px;
+    height: 28px;
+    top: 363px;
+    left: 114px;
+    opacity: 1;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 36px;
+    letter-spacing: -1.5%;
+    margin: 0px;
+    padding: 0px;
+}
+
+.info-formation h4 {
+    width: 293px;
+    height: 25px;
+    top: 402px;
+    left: 114px;
+    opacity: 1;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400px;
+    font-size: 16px;
+    line-height: 25px;
+    letter-spacing: 0%;
+    margin: 0px;
+    padding: 0px;
+}
+
+.etoiles {
+    width: 116.1300277709961;
+    height: 19.19999885559082;
+    top: 432px;
+    left: 114px;
+    opacity: 1;
+    color: #FFC700;
+    margin: 0px;
+    padding: 0px;
+}
+
+.p1 {
+    width: 280;
+    height: 36;
+    top: 462px;
+    left: 114px;
+    opacity: 1;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 18px;
+    letter-spacing: 0%;
+    margin: 2px;
+    padding: 0px;
+}
+
+.plus {
+    width: 225px;
+    height: 40px;
+    left: -48px;
+    opacity: 1;
+    border-radius: 6px;
+    background-color: #152237;
+    color: #FFFFFF;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    font-size: 15px;
+    line-height: 100%;
+    letter-spacing: -1.5%;
+    text-align: center;
+    vertical-align: middle;
+    margin: 0px;
+    padding: 0px;
+
+
+}
+
+#fond-recente {
+    background-color: #152237;
+    color: #fff;
+    padding: 48px clamp(20px, 6vw, 100px) 52px;
+    margin-top: 50px;
+}
+
+.contenu h2 {
+    margin: 0 0 44px;
+    font-size: clamp(26px, 3vw, 36px);
+    font-weight: 800;
+}
+
+.info-formation2 {
+    display: flex;
+    flex-direction: row;
+    width: auto;
+    margin-left: 40px;
+    background-color: #152237;
+}
+
+#fond-recente h2 {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 800;
+    font-style: "ExtraBold";
+    font-size: 36px;
+    line-height: 72px;
+    letter-spacing: -1.5%;
+
+}
+
+#button-formation button {
+    display: block;
+    margin: 0 auto;
+    width: fit-content;
+    width: 225px;
+    height: 40px;
+    left: -48px;
+    opacity: 1;
+    border-radius: 6px;
+    background-color: #FFFFFF;
+    color: #152237;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    font-size: 15px;
+    line-height: 100%;
+    letter-spacing: -1.5%;
+    margin-top: 50px;
+}
+
+.avis-clients h2 {
+    width: 300px;
+    height: 36;
+    top: 58px;
+    margin-left: 700px;
+    opacity: 1;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 900;
+    font-style: Black;
+    font-size: 40px;
+    line-height: 36px;
+    letter-spacing: -1.5%;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+/* .avis-image img {
+    
+    width: 139;
+    height: 139;
+    top: 160px;
+    left: 150px;
+    opacity: 1;
+    
+
+} */
+.avis-clients h2 {
+    text-align: center;
+    margin-bottom: 56px;
+}
+
+.avis-image {
+    display: flex;
+    gap: 32px;
+}
+
+.avis {
+    flex: 1;
+    min-width: 0;
+}
+
+.avis img {
+    width: 139px;
+    height: 139px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.avis h3 {
+    margin: 6px 0;
+    font-size: 24px;
+}
+
+.avis .note {
+    margin-bottom: 10px;
+    font-size: 24px;
+}
+
+.avis p:last-child {
+    color: #444;
+    line-height: 30px;
+}
+
+
+.avantages {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #F5F5F5;
+    padding: 70px 12%;
+}
+
+.avantages div {
+    width: 48%;
+}
+
+.avantages h2 {
+    margin-bottom: 36px;
+}
+
+.avantages p {
+    font-size: 20px;
+    line-height: 36px;
+}
+
+.avantages img {
+    width: 45%;
+}
+
+.creation {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #44DD8A;
+    padding: 70px 12%;
+}
+
+.creation div {
+    width: 48%;
+}
+
+.creation h2 {
+    margin-bottom: 36px;
+}
+
+.creation p {
+    font-size: 20px;
+    line-height: 36px;
+}
+
+.creation img {
+    width: 45%;
+}
+
+
+.apropos {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #152237;
+    color: white;
+    padding: 70px 12%;
+}
+
+.apropos div {
+    width: 48%;
+}
+
+.apropos h2 {
+    margin-bottom: 36px;
+}
+
+.apropos p {
+    font-size: 16px;
+    line-height: 28px;
+}
+
+.apropos img {
+    width: 35%;
+}
+
+.contact {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: white;
+    padding: 60px 10%;
+    gap: 55px;
+}
+
+.contact h2 {
+    font-size: 40px;
+    font-weight: 900;
+    text-transform: uppercase;
+    color: #152237;
+    text-align: center;
+    border-bottom: 2px solid #44DD8A;
+    padding-bottom: 30px;
+    margin: 0;
+}
+
+.informations {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.informations input {
+    width: 45%;
+    height: 45px;
+    background-color: #152237;
+    color: white;
+    border: none;
+    padding-left: 15px;
+    font-family: "Montserrat", sans-serif;
+    font-size: 15px;
+}
+
+.contact textarea {
+    width: 100%;
+    height: 195px;
+    background-color: #152237;
+    color: white;
+    border: none;
+    padding: 15px;
+    font-family: "Montserrat", sans-serif;
+    font-size: 15px;
+    resize: none;
+}
+
+
+.contact button {
+    width: 350px;
+    max-width: 100%;
+    height: 45px;
+    background-color: #44DD8A;
+    color: #152237;
+    border: none;
+    border-radius: 6px;
+    font-family: "Montserrat", sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.degrade {
+    width: 100%;
+    height: 20px;
+    background: linear-gradient(to right, #44DD8A, #15B7E2);
+}
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    background-color: #152237;
+    color: white;
+    padding: 90px 6% 30px;
+}
+
+.footer img {
+    width: 240px;
+}
+
+.footer h2 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.footer ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    font-size: 15px;
+    line-height: 25px;
+}
+
+.boutons-footer {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.boutons-footer button {
+    margin: 0;
+    border: none;
+    cursor: pointer;
+}
+
+.copy {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #152237;
+    color: white;
+    padding: 25px 6% 120px;
+    font-size: 15px;
+}

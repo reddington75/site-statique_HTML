@@ -1,0 +1,520 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;800;900&display=swap");
+
+/* 1. Réglages communs */
+:root {
+    --bleu: #152237;
+    --or: #ffc700;
+    --degrade: linear-gradient(90deg, #44dd8a, #15b7e2);
+    --marge: max(6%, (100% - 1480px) / 2);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Montserrat", Arial, sans-serif;
+    color: var(--bleu);
+    overflow-wrap: anywhere;
+}
+
+h1, h2, h3, h4, p, ul {
+    margin: 0;
+}
+
+h2, .form h1:first-child {
+    font-size: clamp(26px, 2.4vw, 40px);
+    font-weight: 900;
+    line-height: 1.15;
+    letter-spacing: -0.015em;
+    text-transform: uppercase;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+button, input {
+    font: 500 15px "Montserrat", Arial, sans-serif;
+    border-radius: 6px;
+    min-height: 40px;
+    padding: 8px 16px;
+}
+
+button {
+    border: 0;
+    background: white;
+    color: var(--bleu);
+    min-width: 130px;
+    cursor: pointer;
+}
+
+button:hover {
+    filter: brightness(0.94);
+}
+
+:focus-visible {
+    outline: 3px solid #15b7e2;
+    outline-offset: 3px;
+}
+
+/* 2. Navigation */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    padding: 14px var(--marge);
+    min-height: 80px;
+    background: var(--bleu);
+    color: white;
+    font-size: 15px;
+}
+
+.navbar img {
+    width: 84px;
+}
+
+.navbar input {
+    width: 32%;
+    max-width: 420px;
+    min-width: 0;
+    background: transparent;
+    border: 1px solid white;
+    color: white;
+}
+
+.navbar input::placeholder {
+    color: white;
+}
+
+.btn-inscription, .form button:last-of-type {
+    background: var(--degrade);
+}
+
+/* 3. Bannière. Le chemin part du dossier CSS. */
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+    min-height: 451px;
+    padding: 60px 6%;
+    text-align: center;
+    background:
+        linear-gradient(90deg, #45dd8ad9, #20bed2d9),
+        url("../Image/bg-header.png") center / cover;
+}
+
+.hero h2 {
+    font-size: clamp(30px, 3.4vw, 48px);
+    font-weight: 800;
+}
+
+.hero h3 {
+    font-size: clamp(16px, 1.5vw, 20px);
+    font-weight: 500;
+    text-transform: uppercase;
+}
+
+/* 4. Formations populaires et récentes */
+.contenu, #fond-recente {
+    padding: 52px var(--marge) 0;
+}
+
+#fond-recente {
+    background: var(--bleu);
+    color: white;
+}
+
+.contenu h2, #fond-recente h2 {
+    margin-bottom: 44px;
+    font-size: clamp(26px, 3vw, 36px);
+    font-weight: 800;
+}
+
+/* Le div du bouton possède aussi la classe info-formation.
+   Seules les sections doivent afficher quatre colonnes. */
+section.info-formation, .info-formation2 {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 40px clamp(20px, 5vw, 90px);
+}
+
+/* Ces règles ne touchent pas aux portraits des clientes. */
+.contenu article, #fond-recente article {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-content: start;
+    row-gap: 6px;
+}
+
+.contenu article img, #fond-recente article img {
+    grid-area: 1 / 1;
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    background: #44dd8a;
+}
+
+/* Le prix partage la première case de la grille avec l'image. */
+.contenu article p:last-child, #fond-recente article p:last-child {
+    grid-area: 1 / 1;
+    place-self: end;
+    transform: translateY(50%);
+    margin-right: 10px;
+    padding: 5px 10px;
+    background: white;
+    color: var(--bleu);
+    border-radius: 24px;
+    font-weight: 700;
+    box-shadow: 0 2px 8px #0002;
+}
+
+:is(.contenu, #fond-recente) article :is(h3, h4, p:not(:last-child)) {
+    margin-inline: 12px;
+}
+
+:is(.contenu, #fond-recente) article h3 {
+    margin-top: 20px;
+    font-size: clamp(20px, 1.45vw, 24px);
+    letter-spacing: -0.015em;
+}
+
+:is(.contenu, #fond-recente) article h4 {
+    font-size: 16px;
+    line-height: 25px;
+    font-weight: 400;
+}
+
+.etoiles, .avis .note {
+    color: var(--or);
+    font-size: 20px;
+    line-height: 1.2;
+}
+
+div.info-formation, #button-formation {
+    text-align: center;
+    padding: 48px 16px 52px;
+}
+
+div.info-formation button, #button-formation button {
+    width: min(225px, 100%);
+}
+
+div.info-formation button {
+    background: var(--bleu);
+    color: white;
+}
+
+/* 5. Avis clients */
+.avis-clients {
+    padding: 58px max(9%, (100% - 1380px) / 2) 80px;
+    min-height: 597px;
+}
+
+.avis-clients h2 {
+    text-align: center;
+    margin-bottom: 56px;
+}
+
+.avis-image {
+    display: flex;
+    gap: 32px;
+}
+
+.avis {
+    flex: 1;
+    min-width: 0;
+}
+
+.avis img {
+    width: 139px;
+    height: 139px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.avis h3 {
+    margin: 6px 0;
+    font-size: 24px;
+}
+
+.avis .note {
+    margin-bottom: 10px;
+    font-size: 24px;
+}
+
+.avis p:last-child {
+    color: #444;
+    line-height: 30px;
+}
+
+/* 6. Avantages, création de formations et présentation.
+   Dans ce HTML, les images, titres et paragraphes sont directement
+   dans body. Les six premiers blocs occupent chacun une ligne. */
+body {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+body > * {
+    grid-column: 1 / -1;
+    min-width: 0;
+}
+
+body > img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 70px 12% 70px 2%;
+}
+
+body > h2 {
+    padding: 70px 3% 36px 12%;
+    align-self: stretch;
+}
+
+body > p {
+    padding: 0 3% 70px 12%;
+    font-size: clamp(17px, 1.4vw, 24px);
+    line-height: 1.8;
+}
+
+/* Avantages : texte à gauche, image à droite. */
+body > img[src$="avantages.png"] {
+    grid-area: 7 / 2 / 9 / 3;
+    background: #f5f5f5;
+}
+
+body > h2:first-of-type {
+    grid-area: 7 / 1;
+    background: #f5f5f5;
+}
+
+body > p:first-of-type {
+    grid-area: 8 / 1;
+    background: #f5f5f5;
+}
+
+/* Création de formations : image à gauche. */
+body > img[src$="become-author.png"] {
+    grid-area: 9 / 1 / 11 / 2;
+    padding-inline: 12% 2%;
+    background: #44dd8a;
+}
+
+body > h2:nth-of-type(2) {
+    grid-area: 9 / 2;
+    padding-inline: 3% 12%;
+    background: #44dd8a;
+}
+
+body > p:nth-of-type(2) {
+    grid-area: 10 / 2;
+    padding-inline: 3% 12%;
+    background: #44dd8a;
+}
+
+/* À propos */
+body > img[src$="logo.png"] {
+    grid-area: 11 / 2 / 13 / 3;
+    background: var(--bleu);
+    padding: 15%;
+}
+
+body > h2:last-of-type {
+    grid-area: 11 / 1;
+}
+
+body > p:last-of-type {
+    grid-area: 12 / 1;
+    font-size: 16px;
+}
+
+body > h2:last-of-type, body > p:last-of-type {
+    color: white;
+    background: var(--bleu);
+}
+
+/* 7. Contact et pied de page. Les boutons du HTML ne permettent
+   pas encore de saisir un nom, une adresse ou un message. */
+.form {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    padding: 60px var(--marge) 32px;
+    background: var(--bleu);
+    color: white;
+}
+
+.form br {
+    display: none;
+}
+
+.form h1:first-child {
+    grid-column: 1 / -1;
+    text-align: center;
+    margin-bottom: 18px;
+}
+
+.form button:nth-of-type(-n+2) {
+    grid-column: span 2;
+    text-align: left;
+}
+
+.form button:nth-of-type(3) {
+    grid-column: 1 / -1;
+    min-height: 120px;
+    text-align: left;
+}
+
+.form button:nth-of-type(4) {
+    grid-column: 1 / -1;
+    justify-self: center;
+    background: var(--degrade);
+    margin-bottom: 50px;
+}
+
+.form img {
+    grid-area: 5 / 1 / 7 / 2;
+    width: 140px;
+    align-self: center;
+}
+
+.form h1:not(:first-child) {
+    font-size: 18px;
+}
+
+.form h1:nth-of-type(2) { grid-area: 5 / 2; }
+.form ul:first-of-type { grid-area: 6 / 2; }
+.form h1:last-of-type { grid-area: 5 / 3; }
+.form ul:last-of-type { grid-area: 6 / 3; }
+.form button:nth-of-type(5) { grid-area: 5 / 4; }
+.form button:last-of-type { grid-area: 6 / 4; }
+
+.form button {
+    align-self: start;
+    min-width: 0;
+}
+
+.form ul {
+    list-style: none;
+    padding: 0;
+    line-height: 1.8;
+}
+
+.form p {
+    grid-column: span 2;
+    margin-top: 24px;
+}
+
+.form p:last-child {
+    text-align: right;
+}
+
+/* 8. Tablettes et téléphones */
+@media (max-width: 1180px) {
+    section.info-formation, .info-formation2 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 900px) {
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    .navbar input {
+        order: 1;
+        width: 100%;
+        max-width: none;
+    }
+
+    body, .form {
+        display: block;
+    }
+
+    body > img {
+        height: auto;
+    }
+
+    body > img[src], body > h2, body > p {
+        padding: 36px 6%;
+    }
+
+    body > h2:nth-of-type(n) {
+        padding: 0 6% 20px;
+    }
+
+    body > p:nth-of-type(n) {
+        padding: 0 6% 40px;
+    }
+
+    body > img[src$="logo.png"] {
+        padding-inline: 28%;
+    }
+
+    .form > :not(br) {
+        display: block;
+        margin: 16px auto;
+        text-align: center;
+    }
+
+    .form button {
+        width: min(100%, 460px);
+    }
+
+    .form h1:not(:first-child) {
+        margin-top: 32px;
+    }
+}
+
+@media (max-width: 720px) {
+    .avis-image {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .avis-clients {
+        padding: 40px 6%;
+    }
+
+    .avis-clients h2 {
+        margin-bottom: 32px;
+    }
+}
+
+@media (max-width: 600px) {
+    .navbar > * {
+        flex: 1 1 40%;
+        min-width: 0;
+    }
+
+    .navbar img {
+        max-width: 84px;
+    }
+
+    .navbar p {
+        text-align: right;
+    }
+
+    .navbar input {
+        flex-basis: 100%;
+    }
+
+    .navbar button {
+        padding-inline: 6px;
+    }
+
+    section.info-formation, .info-formation2 {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .hero {
+        min-height: 340px;
+    }
+}
