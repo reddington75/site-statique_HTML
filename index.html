@@ -25,7 +25,7 @@
     </header>
     <section class="hero">
         <h1>Klivio, l’allié de votre progression</h1>
-      <h2>Les meilleures formations sur le développement personnel</h2>
+        <h2>Les meilleures formations sur le développement personnel</h2>
         <button type="button">En savoir plus</button>
     </section>
     <section class="contenu">
@@ -78,7 +78,7 @@
     </div>
     <section id="fond-recente">
         <h2>Les formations récentes</h2>
-       <div class="info-formation2">
+        <div class="info-formation2">
 
             <article>
                 <img src="Image/img-course.png" alt="fond verts" class="img-src">
@@ -116,7 +116,7 @@
                     équipe</p>
                 <p>15,99 € 60 €</p>
             </article>
-       </div>
+        </div>
         <div id="button-formation">
             <button type="button">Voir plus de formations</button>
         </div>
@@ -146,35 +146,45 @@
     <section class="avantages">
         <div>
             <h2>Les avantages Klivio</h2>
-            <p>Suivi de sa progression<br>
-                Exercices et QCM pour la mise en pratique <br>
-                Possibilité de télécharger/imprimer les formations<br>
-                Contenu qualitatif et vérifié<br>
-                Suivi en autonomie, 24h/24 , 7j/7<br>
-                Espaces d’échanges dédiés pour poser ses questions
-                sur les formations</p>
+
+            <div class="liste">
+                <img src="Image/icones.png" alt="">
+
+                <p>Suivi de sa progression<br>
+                    Exercices et QCM pour la mise en pratique<br>
+                    Possibilité de télécharger/imprimer les formations<br>
+                    Contenu qualitatif et vérifié<br>
+                    Suivi en autonomie, 24h/24, 7j/7<br>
+                    Espaces d’échanges dédiés pour poser ses questions
+                    sur les formations</p>
+            </div>
         </div>
 
-        <img src="./Image/avantages.png"
-            alt="Femme souriante devant son ordinateur portable, à côté de deux plantes en pot.">
+        <img src="Image/avantages.png" alt="Femme devant son ordinateur">
     </section>
+
     <section class="creation">
-        <img src="./Image/become-author.png"
-            alt="Personne qui prend des notes dans un carnet pendant une visioconférence.">
+        <img src="Image/become-author.png" alt="Personne qui prend des notes">
 
         <div>
-            <h2>Créez vos formations</h2>
-            <p>Commission unique, au pourcentage sur les ventes<br>
-                Mise en avant sur la plateforme<br>
-                Contrôle total sur le cours : contenu, prix<br>
-                Fonctionnalités avancées : espace commentaires,
-                possibilité de créer des QCM, exercices, vidéos,
-                téléchargement en PDF, suivi des statistiques des
-                ventes, gestion de codes promos, gestion de la
-                facturation, etc<br>
-                Le professeur reste 100% propriétaire de sa
-                formation et conserve tous ses droits d’auteur</p>
+            <h2>Créez vos formations avec Klivio</h2>
+
+            <div class="liste">
+                <img src="Image/icones-2.png" alt="">
+
+                <p>Commission unique, au pourcentage sur les ventes<br>
+                    Mise en avant sur la plateforme<br>
+                    Contrôle total sur le cours : contenu, prix<br>
+                    Fonctionnalités avancées : espace commentaires,
+                    possibilité de créer des QCM, exercices, vidéos,
+                    téléchargement en PDF, suivi des statistiques des
+                    ventes, gestion de codes promos, gestion de la
+                    facturation, etc.<br>
+                    Le professeur reste 100% propriétaire de sa
+                    formation et conserve tous ses droits d’auteur</p>
+            </div>
         </div>
+    </section>
     </section>
     <section class="apropos">
         <div>
@@ -196,19 +206,19 @@
     </section>
     <form class="contact">
 
-    <h2>Nous contacter</h2>
+        <h2>Nous contacter</h2>
 
-    <div class="informations">
-      <button type="button">nom</button>
-    <button type="button">email</button> <br>
-    <button type="button">votre message</button><br>
-    <button type="button">envoyer</button><br>
-    </div>
+        <div class="informations">
+            <input type="text" name="nom" placeholder="Nom">
 
+            <input type="email" name="email" placeholder="Email">
+        </div>
 
-    <button type="submit">Envoyer</button>
+        <textarea name="message" placeholder="Votre message"></textarea>
 
-</form>
+        <button type="submit">Envoyer</button>
+
+    </form>
     <div class="degrade"></div>
     <footer class="footer">
 
@@ -216,21 +226,31 @@
 
         <div class="mentions">
             <h2>Mentions légales</h2>
-           <ul>
-    <li>CGU</li>
-    <li>CGV</li>
-    <li>FAQ</li>
-    <li>Contact</li>
-</ul>
+            <ul>
+                <li>CGU</li>
+                <li>CGV</li>
+                <li>FAQ</li>
+                <li>Contact</li>
+            </ul>
         </div>
 
         <div class="coordonnees">
-        <h2>Coordonnées</h2>
+            <h2>Coordonnées</h2>
             <ul>
-                <li>1 place république,<br>
-                    75003 Paris</li>
-                <li>01.02.03.04.05</li>
-                <li>contact@klivio.fr</li>
+                <li>
+                    <img src="./Image/marker-02.png" alt="icone d'adresse">
+                    <span>1 place république,<br>75003 Paris</span>
+                </li>
+
+                <li>
+                    <img src="./Image/phone.png" alt="icone de telephone ">
+                    01.02.03.04.05
+                </li>
+
+                <li>
+                    <img src="./Image/mail-01.png" alt="icone de mail">
+                    contact@klivio.fr
+                </li>
             </ul>
         </div>
 
@@ -243,8 +263,17 @@
 
     <div class="copy">
         <p>© Klivio - 2025</p>
-        <p>Suivez-nous</p>
+
+        <div class="reseaux">
+            <p>Suivez-nous</p>
+
+            <img src="./Image/Vector.png" alt="Facebook">
+            <img src="./Image/Social Icons-2.png" alt="X">
+            <img src="./Image/Social Icons.png" alt="Instagram">
+            <img src="./Image/Social Icons-3.png" alt="LinkedIn">
+        </div>
     </div>
+
 </body>
 
 </html>

@@ -539,15 +539,26 @@ article img {
 
 .footer {
     display: flex;
-    justify-content: space-between;
     align-items: flex-start;
     background-color: #152237;
     color: white;
     padding: 90px 6% 30px;
 }
 
-.footer img {
-    width: 240px;
+.mentions {
+    margin-left: 19%;
+}
+
+.coordonnees {
+    margin-left: 7%;
+}
+
+.boutons-footer {
+    margin-left: auto;
+}
+
+.footer>img {
+    width: 243px;
 }
 
 .footer h2 {
@@ -564,6 +575,7 @@ article img {
     font-size: 15px;
     line-height: 25px;
 }
+
 
 .boutons-footer {
     display: flex;
@@ -585,4 +597,62 @@ article img {
     color: white;
     padding: 25px 6% 120px;
     font-size: 15px;
+    border-top: 2px solid #44DD8A;
+}
+
+.reseaux {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.reseaux img {
+    width: 30px;
+    height: 30px;
+}
+
+.avantages .liste,
+.creation .liste {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    width: 100%;
+}
+
+.liste img {
+    width: 30px;
+    height: auto;
+    flex-shrink: 0;
+}
+
+.liste p {
+    margin: 0;
+}
+
+.avantages .liste p {
+    line-height: 47px;
+}
+
+@media screen and (max-width: 393px) {
+
+    .footer {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .copy {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .informations {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .informations input {
+        width: 100%;
+    }
+
 }
