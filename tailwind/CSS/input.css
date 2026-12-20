@@ -1,0 +1,584 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.gras {
+    @apply font-bold;
+}
+
+.noir-et-blanc {
+    @apply grayscale;
+}
+
+.texte-gris {
+    @apply text-grisclair;
+}
+
+.largeur-complete {
+    @apply w-full;
+}
+
+.bordure {
+    @apply border;
+}
+
+.arrondi {
+    @apply rounded-full;
+}
+
+.majuscule {
+    @apply uppercase;
+}
+
+.fond-noir {
+    @apply bg-noir;
+}
+
+.texte-blanc {
+    @apply text-white;
+}
+
+.fond-charbon {
+    @apply bg-charbon;
+}
+
+.aligne-centre {
+    @apply items-center;
+}
+
+.espace-entre {
+    @apply justify-between;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+h1 {
+    font-size: 72px;
+    font-weight: 900;
+    line-height: 1.05;
+}
+
+h2 {
+    font-size: 40px;
+    font-weight: 800;
+    margin-bottom: 30px;
+}
+
+h3 {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+h4, p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+button {
+    background-color: white;
+    color: #101010;
+    padding: 12px 25px;
+    min-height: 44px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #D1D1D1;
+    color: #101010;
+}
+
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid #FFFFFF;
+    outline-offset: 3px;
+}
+
+input,
+textarea {
+    background-color: #101010;
+    color: white;
+    border: 1px solid #D1D1D1;
+    padding: 12px 15px;
+    min-height: 45px;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #D1D1D1;
+}
+
+.navbar {
+    flex-wrap: wrap;
+    padding: 20px 6%;
+    gap: 20px;
+    border-bottom: 1px solid #494949;
+}
+
+.navbar img {
+    width: 110px;
+}
+
+.navbar input {
+    width: 250px;
+}
+
+.btn-inscription {
+    background-color: #101010;
+    color: white;
+    border: 1px solid white;
+}
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    background-image:
+        linear-gradient(rgba(225, 225, 225, 0.88), rgba(200, 200, 200, 0.80)),
+        url("../Image/bg-header.png");
+    background-size: cover;
+    background-position: center;
+    background-blend-mode: normal, luminosity;
+    min-height: 520px;
+    padding: 75px 6%;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #101010;
+    gap: 25px;
+}
+
+.hero h1 {
+    max-width: 900px;
+}
+
+.hero h2 {
+    font-size: 20px;
+    font-weight: 400;
+    max-width: 650px;
+    margin: 0;
+    color: #353535;
+}
+
+.contenu,
+#fond-recente,
+.avis-clients,
+.avantages,
+.creation,
+.apropos {
+    padding: 70px 6%;
+}
+
+.hero button {
+    background-color: #101010;
+    color: white;
+}
+
+.hero button:focus-visible,
+#button-formation button:focus-visible {
+    outline-color: #101010;
+}
+
+.contenu,
+body > .info-formation {
+    background-color: #101010;
+    color: white;
+}
+
+#fond-recente,
+.avantages {
+    background-color: #E8E8E8;
+    color: #101010;
+}
+
+#fond-recente .texte-gris,
+.avantages .texte-gris {
+    color: #404040;
+}
+
+.avis-clients {
+    background-color: #252525;
+    color: white;
+}
+
+.apropos {
+    background-color: #E8E8E8;
+    color: #101010;
+    text-align: center;
+}
+
+.apropos .texte-gris {
+    color: #404040;
+}
+
+.info-formation,
+.info-formation2,
+.avis-image {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.info-formation article,
+.info-formation2 article {
+    width: 48%;
+    min-width: 460px;
+    flex-grow: 1;
+    display: grid;
+    grid-template-columns: 40% 1fr;
+    gap: 10px 0;
+    padding: 15px;
+    background-color: #252525;
+    border-radius: 12px;
+}
+
+.info-formation2 article {
+    background-color: white;
+    color: #101010;
+    grid-template-columns: 1fr 40%;
+}
+
+.info-formation article img,
+.info-formation2 article img {
+    width: 100%;
+    height: 100%;
+    min-height: 220px;
+    object-fit: cover;
+    background-color: #B5B5B5;
+    grid-row: 1 / 6;
+    border-radius: 8px;
+}
+
+.info-formation article h3,
+.info-formation article h4,
+.info-formation article p,
+.info-formation2 article h3,
+.info-formation2 article h4,
+.info-formation2 article p {
+    grid-column: 2;
+    margin: 0 15px;
+}
+
+.info-formation2 article img {
+    grid-column: 2;
+}
+
+.info-formation2 article h3,
+.info-formation2 article h4,
+.info-formation2 article p {
+    grid-column: 1;
+}
+
+.info-formation article p:last-child,
+.info-formation2 article p:last-child {
+    margin-top: auto;
+    font-weight: 800;
+    font-size: 20px;
+    border-top: 1px solid #9A9A9A;
+    padding-top: 12px;
+}
+
+.etoiles,
+.note {
+    font-size: 20px;
+    color: #FFC700;
+}
+
+body > .info-formation,
+#button-formation {
+    display: flex;
+    justify-content: center;
+    padding: 30px 20px;
+}
+
+#button-formation button {
+    background-color: #101010;
+    color: white;
+}
+
+.avis {
+    width: 47%;
+    flex-grow: 1;
+    padding: 30px;
+    display: grid;
+    grid-template-columns: 110px 1fr;
+    gap: 12px 20px;
+    align-items: start;
+    text-align: left;
+    background-color: #101010;
+    border-radius: 12px;
+}
+
+.avis img {
+    width: 110px;
+    height: 145px;
+    object-fit: cover;
+    border-radius: 8px;
+    grid-row: 1 / 4;
+}
+
+.avantages,
+.creation,
+.apropos {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.avantages,
+.creation {
+    flex-direction: row-reverse;
+}
+
+.avantages > div,
+.creation > div {
+    width: 50%;
+}
+
+.avantages > img,
+.creation > img {
+    width: 45%;
+}
+
+.apropos {
+    flex-direction: column-reverse;
+}
+
+.apropos > div {
+    max-width: 850px;
+}
+
+.apropos > img {
+    width: 270px;
+    max-width: 100%;
+    margin: auto;
+    background-color: #101010;
+    padding: 30px;
+}
+
+.liste {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.liste img {
+    width: 30px;
+    flex-shrink: 0;
+    filter: grayscale(1) brightness(0) invert(1);
+}
+
+.avantages .liste img {
+    filter: brightness(0);
+}
+
+.liste p {
+    line-height: 1.8;
+}
+
+.contact {
+    display: flex;
+    flex-direction: column;
+    max-width: 900px;
+    margin: auto;
+    padding: 70px 25px;
+    gap: 25px;
+}
+
+.contact h2 {
+    margin-bottom: 0;
+}
+
+.informations {
+    display: flex;
+    gap: 20px;
+}
+
+.informations input {
+    width: 50%;
+}
+
+.contact textarea {
+    height: 200px;
+}
+
+.contact button {
+    align-self: flex-start;
+}
+
+.degrade {
+    height: 1px;
+    background-color: #494949;
+}
+
+.footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 50px 6%;
+    gap: 35px;
+}
+
+.footer > img {
+    width: 160px;
+    align-self: flex-start;
+}
+
+.footer h2 {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.footer ul {
+    line-height: 2;
+}
+
+.coordonnees li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.coordonnees img {
+    width: 20px;
+    height: 20px;
+}
+
+.boutons-footer {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.copy {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 6%;
+    gap: 20px;
+    border-top: 1px solid #494949;
+}
+
+.reseaux {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 15px;
+}
+
+.reseaux img {
+    width: 25px;
+    height: 25px;
+}
+
+@media screen and (max-width: 767px) {
+
+    h1 {
+        font-size: 38px;
+    }
+
+    h2 {
+        font-size: 28px;
+    }
+
+    .navbar {
+        padding: 20px;
+        gap: 15px;
+    }
+
+    .navbar input {
+        width: 100%;
+    }
+
+    .navbar button {
+        width: 46%;
+        padding: 10px;
+    }
+
+    .hero {
+        min-height: 430px;
+        padding: 40px 20px;
+    }
+
+    .hero h2 {
+        font-size: 18px;
+    }
+
+    .contenu,
+    #fond-recente,
+    .avis-clients,
+    .avantages,
+    .creation,
+    .apropos,
+    .contact {
+        padding: 40px 20px;
+    }
+
+    .info-formation,
+    .info-formation2,
+    .avis-image,
+    .avantages,
+    .creation,
+    .apropos,
+    .informations,
+    .footer,
+    .copy {
+        flex-direction: column;
+    }
+
+    .info-formation article,
+    .info-formation2 article,
+    .avis,
+    .avantages > div,
+    .creation > div,
+    .apropos > div,
+    .avantages > img,
+    .creation > img,
+    .informations input,
+    .contact button {
+        width: 100%;
+    }
+
+    .info-formation article,
+    .info-formation2 article {
+        display: flex;
+        flex-direction: column;
+        min-width: 0;
+    }
+
+    .info-formation article img,
+    .info-formation2 article img {
+        height: auto;
+        min-height: 0;
+        aspect-ratio: 4 / 3;
+    }
+
+    .avantages,
+    .apropos {
+        flex-direction: column-reverse;
+    }
+
+    .avis {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .footer,
+    .copy {
+        align-items: center;
+        text-align: center;
+    }
+
+    .footer > img {
+        align-self: center;
+    }
+
+    .reseaux {
+        justify-content: center;
+    }
+}

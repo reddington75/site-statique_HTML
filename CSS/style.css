@@ -633,17 +633,311 @@ article img {
     line-height: 47px;
 }
 
-@media screen and (max-width: 393px) {
+.menu {
+    display: none;
+}
+.menu {
+    display: none;
+}
 
-    .footer {
-        flex-direction: column;
+@media screen and (max-width: 767px) {
+
+    .navbar {
+        display: flex;
+        justify-content: space-between;
         align-items: center;
-        gap: 30px;
+        padding: 0 25px;
+        height: 80px;
     }
 
-    .copy {
+    .navbar img {
+        position: static;
+        width: 84px;
+        height: auto;
+    }
+
+    .navbar p,
+    .navbar input,
+    .navbar .btn-connexion,
+    .navbar .btn-inscription {
+        display: none;
+    }
+
+    .menu {
+        display: block;
+        background-color: transparent;
+        color: white;
+        border: none;
+        font-size: 24px;
+    }
+
+    .hero {
+        height: auto;
+        padding: 45px 25px 35px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+        line-height: 39px;
+        margin: 0;
+    }
+
+    .hero h2 {
+        font-size: 20px;
+        line-height: 24px;
+        margin: 28px 0;
+    }
+
+    .hero button {
+        border: none;
+    }
+
+    .contenu {
+        padding: 25px 20px 0;
+    }
+
+    .contenu h2,
+    #fond-recente h2 {
+        font-size: 30px;
+        line-height: 39px;
+        text-align: center;
+        max-width: 310px;
+        margin: 0 auto 35px;
+    }
+
+    .info-formation,
+    .info-formation2 {
         flex-direction: column;
-        gap: 15px;
+        align-items: center;
+        margin-left: 0;
+        gap: 45px;
+    }
+
+    article {
+        width: 100%;
+        max-width: 305px;
+        height: auto;
+        position: relative;
+    }
+
+    article img {
+        width: 100%;
+        height: 205px;
+        margin: 0;
+        object-fit: cover;
+    }
+
+    .info-formation h3,
+    .info-formation2 h3 {
+        width: auto;
+        height: auto;
+        font-size: 24px;
+        line-height: 28px;
+        margin: 24px 12px 6px;
+    }
+
+    .info-formation h4,
+    .info-formation2 h4 {
+        width: auto;
+        height: auto;
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 22px;
+        margin: 0 12px;
+    }
+
+    .info-formation article p,
+    .info-formation2 article p {
+        font-size: 16px;
+        line-height: 20px;
+        margin: 5px 12px;
+    }
+
+    .etoiles {
+        color: #FFC700;
+    }
+
+    article .prix {
+        position: absolute;
+        top: 185px;
+        right: 0;
+        background-color: #152237;
+        color: white;
+        border-radius: 20px;
+        padding: 6px 10px;
+        font-weight: 700;
+    }
+
+    .prix s {
+        font-size: 10px;
+        font-weight: 400;
+    }
+
+    #fond-recente .prix {
+        background-color: white;
+        color: #152237;
+    }
+
+    .info-formation button {
+        margin-top: 40px;
+        margin-bottom: 45px;
+        border: none;
+    }
+
+    #fond-recente {
+        margin-top: 0;
+        padding: 35px 20px 50px;
+    }
+
+    #button-formation button {
+        border: none;
+    }
+
+    .avis-clients {
+        padding: 30px 25px;
+    }
+
+    .avis-clients h2 {
+        width: 100%;
+        font-size: 30px;
+        line-height: 36px;
+        margin: 0 0 30px;
+    }
+
+    .avis-image {
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
+    }
+
+    .avis {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        text-align: center;
+    }
+
+    .avis img {
+        width: 139px;
+        height: 139px;
+        border-radius: 50%;
+    }
+
+    .avis .note {
+        margin: 8px 0;
+    }
+
+    .avis p:last-child {
+        text-align: left;
+        font-size: 16px;
+        line-height: 30px;
+    }
+
+    .avantages {
+        flex-direction: column;
+        padding: 30px 30px 35px;
+        gap: 25px;
+    }
+
+    .avantages div {
+        width: 100%;
+    }
+
+    .avantages h2 {
+        text-align: center;
+        text-transform: uppercase;
+        font-size: 30px;
+        font-weight: 900;
+        margin: 0 0 25px;
+    }
+
+    .avantages > img {
+        width: 100%;
+        height: auto;
+    }
+
+    .avantages .liste p {
+        font-size: 20px;
+        line-height: 28px;
+    }
+
+    .creation {
+        flex-direction: column;
+        padding: 30px;
+        gap: 25px;
+    }
+
+    .creation > div {
+        display: contents;
+    }
+
+    .creation h2 {
+        order: 1;
+        font-size: 30px;
+        font-weight: 900;
+        text-align: center;
+        text-transform: uppercase;
+        margin: 0;
+    }
+
+    .creation > img {
+        order: 2;
+        width: 100%;
+        height: auto;
+    }
+
+    .creation .liste {
+        order: 3;
+        width: 100%;
+    }
+
+    .creation .liste p {
+        font-size: 20px;
+        line-height: 28px;
+    }
+
+    .apropos {
+        flex-direction: column;
+        padding: 0;
+        background-color: #152237;
+        color: #152237;
+    }
+
+    .apropos div {
+        width: 100%;
+        background-color: #F5F5F5;
+        padding: 30px 25px;
+    }
+
+    .apropos h2 {
+        font-size: 30px;
+        font-weight: 900;
+        text-transform: uppercase;
+        text-align: center;
+        margin: 0 0 25px;
+    }
+
+    .apropos p {
+        font-size: 18px;
+        line-height: 28px;
+        margin: 0;
+    }
+
+    .apropos img {
+        width: 55%;
+        height: auto;
+        margin: 145px 0;
+    }
+
+    .contact {
+        padding: 30px 15px 40px;
+        gap: 20px;
+    }
+
+    .contact h2 {
+        font-size: 30px;
+        border-bottom: none;
+        padding-bottom: 10px;
     }
 
     .informations {
@@ -653,6 +947,72 @@ article img {
 
     .informations input {
         width: 100%;
+        height: 45px;
+    }
+
+    .contact textarea {
+        width: 100%;
+        height: 185px;
+    }
+
+    .contact button {
+        width: 100%;
+        height: 45px;
+    }
+
+    .contact input::placeholder,
+    .contact textarea::placeholder {
+        color: #CCCCCC;
+    }
+
+    .footer {
+        flex-direction: column;
+        align-items: center;
+        padding: 45px 20px;
+        gap: 35px;
+    }
+
+    .footer > img {
+        width: 243px;
+        max-width: 100%;
+    }
+
+    .mentions {
+        margin-left: 0;
+        text-align: center;
+    }
+
+    .coordonnees {
+        margin-left: 0;
+    }
+
+    .coordonnees h2 {
+        text-align: center;
+    }
+
+    .coordonnees li {
+        display: flex;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .boutons-footer {
+        margin-left: 0;
+    }
+
+    .copy {
+        flex-direction: column;
+        padding: 25px 20px;
+        gap: 15px;
+    }
+
+    .reseaux {
+        gap: 12px;
+    }
+
+    .reseaux img {
+        width: 25px;
+        height: 25px;
     }
 
 }
