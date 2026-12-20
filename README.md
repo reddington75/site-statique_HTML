@@ -3,6 +3,5 @@
 
 ## GitHub Pages
 
-- [Version HTML/CSS](https://epitechwebacademiepromo2028.github.io/W-INT-100-PAR-1-1-integration-26/html-css/)
-
-- [Version Tailwind CSS](https://epitechwebacademiepromo2028.github.io/W-INT-100-PAR-1-1-integration-26/tailwind/)
+- [Version HTML/CSS](https://reddington75.github.io/site-statique_HTML/index.html)
+- [Version Tailwind](https://reddington75.github.io/site-statique_HTML/tailwind/index.html)
