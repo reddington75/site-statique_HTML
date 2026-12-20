@@ -34,7 +34,7 @@ body {
     font-weight: 500;
     font-size: 15px;
     line-height: 1;
-    letter-spacing: 0, 015em;
+    letter-spacing: 0.015em;
     text-align: center;
     color: #FFFFFF;
 
@@ -68,7 +68,7 @@ body {
     font-weight: 500;
     font-size: 15px;
     line-height: 100%;
-    letter-spacing: -1.5%;
+    letter-spacing: -0.015em;
     text-align: center;
     vertical-align: middle;
 
@@ -86,7 +86,7 @@ body {
     font-weight: 500;
     font-size: 15px;
     line-height: 100%;
-    letter-spacing: -1.5%;
+    letter-spacing: -0.015em;
     text-align: center;
     vertical-align: middle;
 
@@ -95,7 +95,7 @@ body {
 .hero {
     background-image:
         linear-gradient(to right, rgba(69, 221, 138, 0.85), rgba(32, 190, 210, 0.85)),
-        url("/Html-CSS/Image/bg-header.png");
+        url("../Image/bg-header.png");
     background-size: cover;
     background-position: center;
     padding: 100px 20px;
@@ -117,10 +117,10 @@ body {
 .hero h2 {
     font-family: "Montserrat", sans-serif;
     font-weight: 500;
-    font-style: Medium;
+
     font-size: 20px;
     line-height: 100%;
-    letter-spacing: -1.5%;
+    letter-spacing: -0.015em;
     text-align: center;
     vertical-align: middle;
     text-transform: uppercase;
@@ -163,7 +163,7 @@ body {
     font-weight: 500;
     font-size: 15px;
     line-height: 100%;
-    letter-spacing: -1.5%;
+    letter-spacing: -0.015em;
     vertical-align: middle;
     /* justify-content: center; 
 align-items: center; */
@@ -171,17 +171,15 @@ align-items: center; */
 }
 
 .contenu h2 {
-    width: 486;
-    height: 72;
     top: 30px;
     left: 97px;
     opacity: 1;
     font-family: "Montserrat", sans-serif;
     font-weight: 800;
-    font-style: "ExtraBold";
+
     font-size: 36px;
     line-height: 72px;
-    letter-spacing: -1.5%;
+    letter-spacing: -0.015em;
 }
 
 article {
@@ -209,7 +207,7 @@ article img {
     font-weight: 700;
     font-size: 24px;
     line-height: 36px;
-    letter-spacing: -1.5%;
+    letter-spacing: -0.015em;
     margin: 0px;
     padding: 0px;
 }
@@ -221,17 +219,15 @@ article img {
     left: 114px;
     opacity: 1;
     font-family: "Montserrat", sans-serif;
-    font-weight: 400px;
+    font-weight: 400;
     font-size: 16px;
     line-height: 25px;
-    letter-spacing: 0%;
+    letter-spacing: 0;
     margin: 0px;
     padding: 0px;
 }
 
 .etoiles {
-    width: 116.1300277709961;
-    height: 19.19999885559082;
     top: 432px;
     left: 114px;
     opacity: 1;
@@ -241,8 +237,6 @@ article img {
 }
 
 .p1 {
-    width: 280;
-    height: 36;
     top: 462px;
     left: 114px;
     opacity: 1;
@@ -250,7 +244,7 @@ article img {
     font-weight: 400;
     font-size: 16px;
     line-height: 18px;
-    letter-spacing: 0%;
+    letter-spacing: 0;
     margin: 2px;
     padding: 0px;
 }
@@ -267,7 +261,7 @@ article img {
     font-weight: 500;
     font-size: 15px;
     line-height: 100%;
-    letter-spacing: -1.5%;
+    letter-spacing: -0.015em;
     text-align: center;
     vertical-align: middle;
     margin: 0px;
@@ -300,10 +294,10 @@ article img {
 #fond-recente h2 {
     font-family: "Montserrat", sans-serif;
     font-weight: 800;
-    font-style: "ExtraBold";
+
     font-size: 36px;
     line-height: 72px;
-    letter-spacing: -1.5%;
+    letter-spacing: -0.015em;
 
 }
 
@@ -322,22 +316,21 @@ article img {
     font-weight: 500;
     font-size: 15px;
     line-height: 100%;
-    letter-spacing: -1.5%;
+    letter-spacing: -0.015em;
     margin-top: 50px;
 }
 
 .avis-clients h2 {
     width: 300px;
-    height: 36;
     top: 58px;
     margin-left: 700px;
     opacity: 1;
     font-family: "Montserrat", sans-serif;
     font-weight: 900;
-    font-style: Black;
+
     font-size: 40px;
     line-height: 36px;
-    letter-spacing: -1.5%;
+    letter-spacing: -0.015em;
     text-transform: uppercase;
     text-align: center;
 }
